@@ -1,8 +1,112 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "MainPage";
+}
+@section Styles {
+    <link rel="stylesheet" href="~/css/mainpage.css" />
 }
 
+
 <div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <h1 class="old-slavonic text-gold" id="Title">Ikony na sprzedaż</h1>
+    <p class="text-black fw-bold">
+        Poniżej przedstawiam gotowe, dostępne ikony, które można nabyć.<br>
+        Jeśli zainteresuje Państwa dana ikona, proszę o kontakt:
+        mariusz@dziubinski.pl
+        <span>lub telefon +48 502 222 000</span>.
+    </p>
+        <div class="container text-center">
+        <div class="row gx-5">
+                <div class="col">
+                    <img src="~/img/JezusNowogr.webp" class="img"/>
+                    <p class="old-slavonic text-gold custom-p">Ikona Jezus Nowogrodzki</p>
+                </div>
+                <div class="col">
+                    <img src="~/img/BozaPoc.jpg" class="img" />
+                    <p class="old-slavonic text-gold custom-p">Ikona Matka Boża Pocieszająca</p>
+                </div>
+                <div class="col">
+                    <img src="~/img/BozaCzes.webp" class="img" />
+                <p class="old-slavonic text-gold custom-p">Ikona Matka Boża Częstochowska</p>
+                </div>
+                <div class="col">
+                    <img src="~/img/SwietySzar.webp" class="img" />
+                    <p class="old-slavonic text-gold custom-p">Ikona Swięty Szarbel Makhlouf</p>
+                </div>
+            </div>
+        </div>
+    <div class="container text-center">
+        <div class="row">
+            <div class="col">
+                <img src="~/img/SwietBrend.webp" class="img" />
+                <p class="old-slavonic text-gold custom-p">Ikona Święty Brendan</p>
+            </div>
+            <div class="col">
+                <img src="~/img/MatBozCzes.webp" class="img" />
+                <p class="old-slavonic text-gold custom-p">Ikona Matka Boża Pocieszająca</p>
+            </div>
+            <div class="col">
+                <img src="~/img/SwietArchMich.webp" class="img" />
+                <p class="old-slavonic text-gold custom-p">Ikona Święty Archanioł Michał</p>
+            </div>
+            <div class="col">
+                <img src="~/img/SwietMarMagd.webp" class="img" />
+                <p class="old-slavonic text-gold custom-p">Ikona Świętej Marii Magdaleny</p>
+            </div>
+        </div>
+    </div>
+    <div class="container text-center">
+        <div class="row">
+            <div class="col">
+                <img src="~/img/JezPantSyn.webp" class="img" />
+                <p class="old-slavonic text-gold custom-p">Ikona Jezus Chrystus Pantokrator Synajski</p>
+            </div>
+            <div class="col">
+                <img src="~/img/SwietMalg.webp" class="img" />
+                <p class="old-slavonic text-gold custom-p">Ikona Świętej Małgorzaty</p>
+            </div>
+            <div class="col">
+                <img src="~/img/Pant.webp" class="img" />
+                <p class="old-slavonic text-gold custom-p">Ikona Pantokrator</p>
+            </div>
+            <div class="col">
+                <img src="~/img/SwietMart.webp" class="img" />
+                <p class="old-slavonic text-gold custom-p">Ikona Świętej Marty</p>
+            </div>
+        </div>
+    </div>
+    <div class="container text-center">
+        <div class="row">
+            <div class="col">
+                <img src="~/img/SwietMikol.webp" class="img" />
+                <p class="old-slavonic custom-p">Ikona Swiętego Mikolaja</p>
+            </div>
+            <div class="col">
+            </div>
+            <div class="col">
+            </div>
+            <div class="col">
+            </div>
+        </div>
+    </div>
 </div>
+
+<script>
+    const images = document.querySelectorAll('.img');
+    function checkVisibility() {
+        const triggerBottom = window.innerHeight * 0.9; 
+        images.forEach(img => {
+            const imgTop = img.getBoundingClientRect().top;
+            if (imgTop < triggerBottom) {
+                img.classList.add('visible');
+                const paragraph = img.nextElementSibling;
+                if (paragraph) {
+                    paragraph.classList.add('visible');
+                }
+            }
+        });
+    }
+
+    window.addEventListener('scroll', checkVisibility);
+    window.addEventListener('load', checkVisibility); 
+</script>
+

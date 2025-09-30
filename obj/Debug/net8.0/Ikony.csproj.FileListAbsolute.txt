@@ -28,4 +28,5 @@ D:\c_sharp\ASP\Ikony\Ikony\obj\Debug\net8.0\refint\Ikony.dll
 D:\c_sharp\ASP\Ikony\Ikony\obj\Debug\net8.0\Ikony.pdb
 D:\c_sharp\ASP\Ikony\Ikony\obj\Debug\net8.0\Ikony.genruntimeconfig.cache
 D:\c_sharp\ASP\Ikony\Ikony\obj\Debug\net8.0\ref\Ikony.dll
+D:\c_sharp\ASP\Ikony\Ikony\obj\Debug\net8.0\Ikony.sourcelink.json
 D:\c_sharp\ASP\Ikony\Ikony\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

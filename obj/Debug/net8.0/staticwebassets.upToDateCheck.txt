@@ -1,8 +1,21 @@
-wwwroot\css\site.css
+wwwroot\css\mainpage.css
 wwwroot\favicon.ico
+wwwroot\img\BozaCzes.webp
+wwwroot\img\BozaPoc.jpg
 wwwroot\img\facebook.png
+wwwroot\img\JezPantSyn.webp
+wwwroot\img\JezusNowogr.webp
 wwwroot\img\logo-removebg-preview.png
+wwwroot\img\MatBozCzes.webp
 wwwroot\img\MiejscePrac.jpg
+wwwroot\img\Pant.webp
+wwwroot\img\SwietArchMich.webp
+wwwroot\img\SwietBrend.webp
+wwwroot\img\SwietMalg.webp
+wwwroot\img\SwietMarMagd.webp
+wwwroot\img\SwietMart.webp
+wwwroot\img\SwietMikol.webp
+wwwroot\img\SwietySzar.webp
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
@@ -61,3 +74,4 @@ wwwroot\lib\jquery\dist\jquery.js
 wwwroot\lib\jquery\dist\jquery.min.js
 wwwroot\lib\jquery\dist\jquery.min.map
 wwwroot\lib\jquery\LICENSE.txt
+wwwroot\css\site.css

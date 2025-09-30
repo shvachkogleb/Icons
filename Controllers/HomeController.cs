@@ -18,6 +18,11 @@ namespace Ikony.Controllers
             return View();
         }
 
+        public IActionResult MadeIcons()
+        {
+            return View();
+        }
+
         public IActionResult Privacy()
         {
             return View();
