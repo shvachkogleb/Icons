@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ikony")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0e1ba2630b4c5c9cb4deca8da0cee460ab1422ee")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7a798dab5010d72bcdabc941280b11f1de72c798")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ikony")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ikony")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

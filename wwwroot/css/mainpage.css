@@ -1,90 +1,359 @@
 ﻿@import url('https://fonts.googleapis.com/css2?family=Ruslan+Display&display=swap');
-html {
-    zoom: 1.05;
-}
-#Title {
-    font-family: 'Ruslan Display', cursive;
-    font-size: 3.125rem; /* 2.5 × 1.25 */
-    letter-spacing: 1.5625px; /* 1.25 × 1.25 */
-    color: #d4af37;
+
+@media (min-width: 768px) {
+    html {
+        font-size: 21px;
+    }
 }
 
-.custom-p {
-    font-family: 'Ruslan Display', cursive;
-    font-size: 21px;
-    color: #d4af37;
-    margin: 20px;
-    transition: all 1s ease;
-    opacity: 0;
+.custom-header {
+    width: 100%;
+    margin-top: -30px;
+    padding: 60px 0;
+    box-sizing: border-box;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../img/background.jpg') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    transition: all 0.5s ease-in-out;
 }
 
-.col {
-    width: 78.125px; /* 62.5 × 1.25 */
-    height: 312.5px; /* 250 × 1.25 */
-    background-color: transparent;
-    margin: 31.25px 15.625px 62.5px 15.625px; /* 25 12.5 50 12.5 × 1.25 */
+    .custom-header:hover {
+        background-size: cover;
+        transform: scale(1.01);
+    }
+
+:root {
+    --primary-font: 'Lato', sans-serif;
+    --serif-font: 'Cormorant Garamond', serif;
+    --dark-color: #222222;
+    --secondary-dark: #333333;
+    --accent-color: #A0835D;
+    --accent-color-hover: #8c7352;
+    --light-bg: #F8F8F8;
 }
 
-.img {
-    width: 234.375px; /* 187.5 × 1.25 */
-    height: 312.5px; /* 250 × 1.25 */
-    transition: transform 1.2s ease, opacity 1s ease;
-    transform: rotateY(90deg);
-    opacity: 0;
+h1, h2, h3, h4, h5, h6, .display-1, .display-2, .display-5 {
+    font-family: var(--serif-font);
+    font-weight: 600;
+}
+
+.card-title {
+    font-family: var(--serif-font);
+    font-weight: 700;
+}
+
+.card-text {
+    font-family: var(--primary-font);
+}
+
+#pracownia p {
+    font-family: var(--serif-font);
+    font-size: 1.15rem !important;
+}
+
+.text-warning {
+    color: var(--accent-color) !important;
+}
+
+.text-white-50 {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.bg-secondary {
+    background-color: var(--secondary-dark) !important;
+}
+
+.page-header {
+    background-color: var(--light-bg);
+    padding: 40px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+    .page-header h1 {
+        font-size: 3rem;
+        font-weight: 700;
+    }
+
+/* АНИМАЦИИ ДЛЯ ВСЕХ КНОПОК */
+.btn {
     position: relative;
+    overflow: hidden;
+    transform: translateY(0);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
-.img.visible {
-    transform: rotateY(0deg);
+    /* Эффект "блеска" при наведении для ВСЕХ кнопок */
+    .btn::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+        transition: left 0.5s;
+    }
+
+    .btn:hover::before {
+        left: 100%;
+    }
+
+
+/* Стили для конкретных типов кнопок */
+.btn-warning {
+    background-color: transparent;
+    border-color: white;
+    color: white;
+    box-shadow: 0 4px 15px rgba(160, 131, 93, 0.3);
+}
+
+    .btn-warning:hover {
+        border-color: var(--accent-color-hover);
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 8px 25px rgba(160, 131, 93, 0.4);
+    }
+
+    .btn-warning:active {
+        transform: translateY(-1px) scale(1.02);
+    }
+
+/* Анимация для outline кнопок */
+.btn-outline-light, .btn-outline-dark {
+    border-width: 2px;
+}
+
+    .btn-outline-light:hover, .btn-outline-dark:hover {
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    
+
+/* Анимация для маленьких кнопок */
+.btn-sm {
+    transition: all 0.3s ease-in-out;
+}
+
+    .btn-sm:hover {
+        transform: translateY(-2px) scale(1.05);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+/* Анимации для карточек */
+.card {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: none;
+}
+
+    .card:hover {
+        transform: translateY(-8px) scale(1.02);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15) !important;
+    }
+
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.4s ease-in-out;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+/* Анимация для текста в карточках */
+.card-body {
+    transition: all 0.3s ease-in-out;
+}
+
+.card:hover .card-body {
+    background: linear-gradient(to bottom, white, #f8f9fa);
+}
+
+a, button, .img-fluid, .card, .ratio {
+    transition: all 0.3s ease-in-out;
+}
+
+.scrolling-navbar.scrolled .navbar-logo {
+    max-height: var(--navbar-height-small);
+}
+
+.scrolling-navbar.scrolled .nav-link {
+    font-size: 0.9rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.bg-hero-image {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('img/ikony-hero-bg.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+    min-height: 30vh;
+    display: flex;
+    align-items: center;
+    padding: 0;
+    transition: all 0.5s ease-in-out;
+}
+
+    .bg-hero-image:hover {
+        background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('img/ikony-hero-bg.jpg') no-repeat center center/cover;
+        background-size: 105% 105%;
+    }
+
+.hero-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 15px;
+    text-align: center;
+}
+
+    .hero-content .display-2 {
+        font-size: 3.5rem;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .hero-content:hover .display-2 {
+        text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero-content .fs-4 {
+        font-size: 1.5rem;
+        font-family: var(--primary-font);
+    }
+
+@media (max-width: 768px) {
+    .bg-hero-image {
+        min-height: 40vh;
+    }
+
+    .hero-content {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+        .hero-content .display-2 {
+            font-size: 2.5rem;
+        }
+
+        .hero-content .fs-4 {
+            font-size: 1.2rem;
+        }
+
+    .btn-warning:hover,
+    .btn-outline-light:hover,
+    .btn-outline-dark:hover {
+        transform: translateY(-2px);
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+}
+
+.process-step {
+    padding: 60px 0;
+    border-bottom: 1px solid #eee;
+    transition: all 0.3s ease-in-out;
+}
+
+    .process-step:hover {
+        background-color: rgba(248, 249, 250, 0.8);
+    }
+
+.process-image {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    transition: all 0.4s ease-in-out;
+}
+
+.process-step:hover .process-image {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.scrolling-gallery {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding-bottom: 5px;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+}
+
+    .scrolling-gallery img {
+        flex: 0 0 auto;
+        width: 300px;
+        height: 200px;
+        object-fit: cover;
+        margin-right: 15px;
+        scroll-snap-align: start;
+        transition: all 0.3s ease-in-out;
+    }
+
+        .scrolling-gallery img:hover {
+            transform: scale(1.08);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+body {
+    overflow-x: hidden;
+}
+
+.custom-header {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    margin-left: -50vw;
+}
+
+#cta-zamowienia {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    margin-left: -50vw;
+}
+
+.img-fluid {
+    height: 442px;
+    transition: all 0.4s ease-in-out;
+}
+
+    .img-fluid:hover {
+        transform: scale(1.03);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+
+/* Дополнительная анимация для картинок в галерее */
+.card-img-top {
+    position: relative;
+    overflow: hidden;
+}
+
+    .card-img-top::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to bottom, transparent, rgba(0,0,0,0.1));
+        opacity: 0;
+        transition: opacity 0.3s ease-in-out;
+    }
+
+.card:hover .card-img-top::after {
     opacity: 1;
 }
-
-.custom-p.visible {
-    opacity: 1;
+.text-FFDEAD {
+    color: #FFDEAD;
 }
-@import url('https://fonts.googleapis.com/css2?family=Ruslan+Display&display=swap');
 
-#Title {
+.ff {
     font-family: 'Ruslan Display', cursive;
-    font-size: 3.125rem; /* 2.5 × 1.25 */
-    letter-spacing: 1.5625px; /* 1.25 × 1.25 */
-    color: #d4af37;
 }
-
-.custom-p {
-    font-family: 'Ruslan Display', cursive;
-    font-size: 21px;
-    color: #d4af37;
-    margin: 10px;
-    transition: all 1s ease;
-    opacity: 0;
-    width: auto;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-}
-
-.col {
-    width: 234.37px;
-    height: auto; /* пусть высота подстраивается под содержимое */
-    display: inline-block;
-    vertical-align: top;
-    margin: 13px; /* отступ между колонками */
-    text-align: center; /* центрируем картинку и подпись */
-}
-
-.img {
-    width: 234.375px;
-    height: 312.5px;
-    display: block; /* чтобы p шел ниже картинки */
-    margin: 0 auto; /* центр картинки */
-}
-
-
-.img.visible {
-    transform: rotateY(0deg);
-    opacity: 1;
-}
-
-.custom-p.visible {
-    opacity: 1;
+.text-gold {
+    color: #d4af37 !important;
 }

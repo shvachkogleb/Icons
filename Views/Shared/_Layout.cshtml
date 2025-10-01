@@ -27,18 +27,18 @@
             <div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
                 <ul class="navbar-nav text-center">
                     <li class="nav-item">
-                        <a class="nav-link nav-anim @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Index" &&
-                                                                                ViewContext.RouteData.Values["Action"]?.ToString() == "Index" ? "active" : "")"
-                           href="@Url.Action("Index", "Home")">Strona główna</a>
+                        <a class="nav-link nav-anim @(ViewContext.RouteData.Values["Controller"]?.ToString() == "MainPage" &&
+                                                                                ViewContext.RouteData.Values["Action"]?.ToString() == "MainPage" ? "active" : "")"
+                           href="@Url.Action("MainPage", "MainPage")">Strona główna</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link nav-anim @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Home" &&
+                        <a class="nav-link nav-anim @(ViewContext.RouteData.Values["Controller"]?.ToString() == "SaleIcons" &&
                                                                                 ViewContext.RouteData.Values["Action"]?.ToString() == "Index" ? "active" : "")"
-                           href="@Url.Action("Index", "Home")">Ikony na sprzedaż</a>
+                           href="@Url.Action("Index", "SaleIcons")">Ikony na sprzedaż</a>
                     </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link nav-anim @(ViewContext.RouteData.Values["Action"]?.ToString() == "MadeIcons" ? "active" : "")"
-                           href="/Home/MadeIcons" id="iconsDropdown">
+                           href="/MadeIcons/MadeIcons" id="iconsDropdown">
                             Ikony Wykonane <i class="fas fa-caret-down custom-dropdown-icon"></i>
                         </a>
                         <ul class="dropdown-menu text-center" aria-labelledby="iconsDropdown">
@@ -90,7 +90,7 @@
         </div>
     </nav>
 
-    <div class="container mt-4">
+    <div class="container mt-4 custom-container">
         @RenderBody()
     </div>
 

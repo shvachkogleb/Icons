@@ -1,0 +1,45 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Ruslan+Display&display=swap');
+
+#Title {
+    font-family: 'Ruslan Display', cursive;
+    font-size: 3.125rem; 
+    letter-spacing: 1.5625px; 
+    color: #d4af37;
+}
+
+.custom-p {
+    font-family: 'Ruslan Display', cursive;
+    font-size: 21px;
+    color: #d4af37;
+    margin: 10px;
+    transition: all 1s ease;
+    opacity: 0;
+}
+
+.icon-col {
+    width: 78.125px; /* если нужно ограничить ширину */
+    background-color: transparent;
+    margin: 31.25px 15.625px 62.5px 15.625px;
+}
+
+.custom-row {
+    height: 450px;
+}
+
+.img {
+    width: 234.375px; 
+    height: 312.5px; 
+    transition: transform 1.2s ease, opacity 1s ease;
+    transform: rotateY(90deg);
+    opacity: 0;
+    position: relative;
+}
+
+.img.visible {
+    transform: rotateY(0deg);
+    opacity: 1;
+}
+
+.custom-p.visible {
+    opacity: 1;
+}

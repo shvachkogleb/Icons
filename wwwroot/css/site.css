@@ -155,4 +155,7 @@ footer {
 .fw-bold {
     color: #FFDEAD;
 }
+.custom-container {
+    width: 100%;
+}
 

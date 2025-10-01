@@ -1,5 +1,9 @@
+wwwroot\css\madeicons.css
 wwwroot\css\mainpage.css
+wwwroot\css\saleicons.css
+wwwroot\css\site.css
 wwwroot\favicon.ico
+wwwroot\img\background.jpg
 wwwroot\img\BozaCzes.webp
 wwwroot\img\BozaPoc.jpg
 wwwroot\img\facebook.png
@@ -74,4 +78,3 @@ wwwroot\lib\jquery\dist\jquery.js
 wwwroot\lib\jquery\dist\jquery.min.js
 wwwroot\lib\jquery\dist\jquery.min.map
 wwwroot\lib\jquery\LICENSE.txt
-wwwroot\css\site.css

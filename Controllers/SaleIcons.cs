@@ -4,11 +4,11 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace Ikony.Controllers
 {
-    public class HomeController : Controller
+    public class SaleIcons : Controller
     {
-        private readonly ILogger<HomeController> _logger;
+        private readonly ILogger<SaleIcons> _logger;
 
-        public HomeController(ILogger<HomeController> logger)
+        public SaleIcons(ILogger<SaleIcons> logger)
         {
             _logger = logger;
         }
@@ -18,10 +18,7 @@ namespace Ikony.Controllers
             return View();
         }
 
-        public IActionResult MadeIcons()
-        {
-            return View();
-        }
+
 
         public IActionResult Privacy()
         {

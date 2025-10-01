@@ -1,0 +1,80 @@
+﻿@{
+    ViewData["Title"] = "SaleIconsPage";
+}
+@section Styles {
+    <link rel="stylesheet" href="~/css/mainpage.css" />
+}
+
+
+
+
+<header class="custom-header">
+    <div class="hero-content">
+        <h1 class="display-2 fw-bold mb-3">Ikona Pisana: Tradycja w Rękach Mistrza</h1>
+        <p class="lead mb-5 fs-4 fw-bold text-FFDEAD">Autentyczne Ikony Bizantyjskie i Ruskie. Naturalne Pigmentы и Золото.</p>
+        <div class="d-flex justify-content-center gap-3">
+            <a href="#" class="btn btn-outline-light btn-lg">Zakup dostępne Ikony</a>
+            <a href="#" class="btn btn-outline-light btn-lg">Zamów Własny Wizerunek</a>
+        </div>
+    </div>
+</header>
+
+
+<main>
+    <div id="galeria-preview" class="container py-5 bg-light">
+        <h2 class="display-5 text-center mb-5 animate-on-scroll ff text-gold">Ikony Dostępne od Ręki</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <img src="~/img/JezPantSyn.webp" class="img-fluid w-100" alt="Ikona Chrystusa">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold ff text-gold">Chrystus Pantokrator</h5>
+                        <p class="card-text">Dostępny do zakupu.</p>
+                        <a href="galeria.html#na_sprzedaz" class="btn btn-sm btn-dark">Zobacz ofertę</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <img src="~/img/BozaCzes.webp" class="img-fluid w-100" alt="Ikona Matki Bożej">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold ff text-gold">Matka Boża Częstochowa</h5>
+                        <p class="card-text">Ikona gotowa do wysyłki.</p>
+                        <a href="galeria.html#na_sprzedaz" class="btn btn-sm btn-dark">Zobacz ofertę</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <img src="~/img/SwietySzar.webp" class="img-fluid w-100" alt="Ikona Świętego">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold ff text-gold">Swięty Szarbel Makhlouf</h5>
+                        <p class="card-text">Jedyny taki egzemplarz w pracowni.</p>
+                        <a href="galeria.html#na_sprzedaz" class="btn btn-sm btn-dark">Zobacz ofertę</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="pracownia" class="container text-center py-5 my-4">
+        <h2 class="display-5 mb-4">Prawdziwe Rzemiosło</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <p class="fs-5">Nasza pracownia pielęgnuje tysiącletnią sztukę ikonografii. Każde dzieło jest tworzone zgodnie z kanonem i techniką *tempery jajowej* na tradycyjnym lewkasie. U nas nie znajdziesz kompromisów – jedynie autentyczne surowce i duchową głębię wizerunku.</p>
+                <a href="pracownia.html" class="btn btn-outline-dark mt-3 custom-button">Dowiedz się więcej o naszej technice</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta-zamowienia" class="bg-dark text-white text-center py-5">
+        <div class="container">
+            <h2 class="display-5 mb-3">Chcesz Ikonę, Której Nie Mamy w Ofercie?</h2>
+            <p class="lead mb-4">Skontaktuj się z nami! Wykonamy wizerunek o dowolnych wymiarach, zgodnie z Twoimi potrzebami i kanonem.</p>
+            <a href="na_zamowienie.html" class="btn btn-outline-light btn-lg">Zamów Indywidualny Projekt</a>
+        </div>
+    </section>
+
+</main>
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
